@@ -1,0 +1,120 @@
+.login-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-logo {
+  margin: 40px 0;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 340px;
+}
+
+.login-form input {
+  border: none;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 15px 5px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.login-form input::placeholder {
+  color: #aaa;
+}
+
+.auto-login {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.auto-login input {
+  margin-right: 10px;
+}
+
+.login-button,
+.google-start-button {
+  border: none;
+  padding: 15px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  margin-bottom: 15px;
+  max-width: 340px;
+}
+
+.login-button {
+  background-color: #000;
+  color: #fff;
+}
+
+.find-credentials {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.google-start-button {
+  background-color: #f0f0f0;
+  color: #000;
+}
+
+.signup-section {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.signup-section h2 {
+  font-size: 18px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.signup-section p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.signup-button {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #000000;
+  padding: 15px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 340px;
+  background-color: #fff;
+  margin-bottom: 10px;
+  text-align: center;
+  box-sizing: border-box; /* 크기 계산 통일 */
+}
+
+.google-signup-button {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #9c9c9c;
+  padding: 15px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 340px;
+  background-color: #fff;
+  color: #9c9c9c;
+  margin-bottom: 10px;
+  text-align: center;
+  box-sizing: border-box; /* 크기 계산 통일 */
+}

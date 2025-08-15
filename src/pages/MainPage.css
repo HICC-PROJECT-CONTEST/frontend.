@@ -1,0 +1,38 @@
+.app-main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* 상단 정렬 */
+  align-items: center; /* 좌우 중앙 정렬 유지 */
+  text-align: center;
+  padding: 20px;
+  margin-top: 80px;
+}
+
+.recommendation-section h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.recommendation-section p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.main-page-img {
+  margin-top: 20px;
+}
+
+.recommendation-button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 18px;
+  cursor: pointer;
+  margin-top: 100px;
+}
